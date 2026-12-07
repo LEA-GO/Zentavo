@@ -1,7 +1,7 @@
 # Zentavo: Personal Budget Tracker for Android
 
-[![Build and Unit Tests](https://github.com/LEA-GO/zentavo-budget-tracker/actions/workflows/build-test.yml/badge.svg)](https://github.com/LEA-GO/zentavo-budget-tracker/actions/workflows/build-test.yml)
-[![Android Lint Check](https://github.com/LEA-GO/zentavo-budget-tracker/actions/workflows/lint.yml/badge.svg)](https://github.com/LEA-GO/zentavo-budget-tracker/actions/workflows/lint.yml)
+[![Build and Unit Tests](https://github.com/LEA-GO/Zentavo/actions/workflows/build-test.yml/badge.svg)](https://github.com/LEA-GO/Zentavo/actions/workflows/build-test.yml)
+[![Android Lint Check](https://github.com/LEA-GO/Zentavo/actions/workflows/lint.yml/badge.svg)](https://github.com/LEA-GO/Zentavo/actions/workflows/lint.yml)
 
 Zentavo is an Android budgeting app, written in Kotlin, that helps people manage their personal finances. Users log expenses against categories, attach receipt photos, set a monthly budget with limits per category, and see where their money goes through a dashboard, charts and a spending history. Gamification (streaks, levels and badges) rewards consistent budgeting. All data is stored on the device with Room, so the app works fully offline.
 
